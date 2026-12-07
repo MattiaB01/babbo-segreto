@@ -1,0 +1,6 @@
+{
+  "name": "Babbo Segreto — Scambio Regali di Natale",
+  "description": "Web app Secret Santa con gestione esclusioni familiari, database partecipanti, estrazione segreta con PIN e notifiche email automatiche.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
